@@ -52,11 +52,11 @@ msgstr "Kunde inte ställa in prioritet %d till aktiviteten med ID %d"
 
 #: ../src/callbacks.c:60
 msgid "Really kill the task?"
-msgstr "Verkligen döda aktiviteten?"
+msgstr "Vill du verkligen tvångsavsluta processen?"
 
 #: ../src/callbacks.c:64
 msgid "Really terminate the task?"
-msgstr "Verkligen terminera aktiviteten?"
+msgstr "Vill du verkligen avsluta processen?"
 
 #: ../src/callbacks.c:88
 msgid "Can't stop process self"
@@ -87,7 +87,7 @@ msgstr "Färre detaljer"
 
 #: ../src/interface.c:57
 msgid "More details"
-msgstr "fler detaljer"
+msgstr "Fler detaljer"
 
 #: ../src/interface.c:90
 msgid "_File"
@@ -187,15 +187,15 @@ msgstr "   10"
 
 #: ../src/interface.c:401
 msgid "Show user tasks"
-msgstr "Visa användaraktiviteter"
+msgstr "Visa användarens processer"
 
 #: ../src/interface.c:406
 msgid "Show root tasks"
-msgstr "Visa rootaktiviteter"
+msgstr "Visa root-processer"
 
 #: ../src/interface.c:411
 msgid "Show other tasks"
-msgstr "Visa övriga aktiviteter"
+msgstr "Visa övriga processer"
 
 #: ../src/interface.c:416
 msgid "Show full cmdline"
@@ -233,7 +233,7 @@ msgstr "Copyright © 2008-2025 LXDE-teamet"
 
 #: ../src/interface.c:474
 msgid "Lightweight task manager for LXDE project"
-msgstr "Lättviktig aktivitetshanterare för LXDE-projektet"
+msgstr "Resurssnål aktivitetshanterare för LXDE-projektet"
 
 #. TRANSLATORS: If it is customary, insert a space before the double percent
 #. sign.
@@ -244,7 +244,7 @@ msgstr "%0.1f %%"
 
 #: ../src/interface.c:717
 msgid "Preferences"
-msgstr "Egenskaper"
+msgstr "Inställningar"
 
 #: ../src/interface.c:725
 msgid "General"
