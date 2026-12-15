@@ -244,7 +244,7 @@ msgstr "%0.1f %%"
 
 #: ../src/interface.c:717
 msgid "Preferences"
-msgstr "Egenskaper"
+msgstr "Inställningar"
 
 #: ../src/interface.c:725
 msgid "General"
